@@ -1,13 +1,13 @@
 ## Hey 👋
 
-I’m a self-taught programmer and IT enthusiast.  
+I’m a self-taught IT enthusiast.  
 
 ### 🔭 Projects
 - **[Falchus.com](https://falchus.com)**
 
 ### 🌱 Skills & Tech Stack
 - **Languages**: Java, JavaScript, HTML, CSS, PHP
-- **Platforms**: Minecraft servers, web development
+- **Focus**: Backend, servers, systems, Minecraft
 - Fast learner, able to pick up new stuff quickly.
 - Prefer working on backend systems.
 - Enjoy exploring all areas of IT.
